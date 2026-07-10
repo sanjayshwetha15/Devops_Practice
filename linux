@@ -1,0 +1,5 @@
+pwd
+ls
+ls -lt
+ls -ltr
+ls -la
